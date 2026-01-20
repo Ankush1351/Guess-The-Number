@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: "Segoe UI", 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: aqua;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+div {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 60px;
+    background: white;
+    padding: 30px 40px;
+    width: 350px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+
+}
+
+input {
+    height: 35px;
+    width: 73px;
+    font-size: large;
+    text-align: center;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: black;
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+    background: #667eea;
+    color: white;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    
+    
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button{
+    -webkit-appearance: none;
+    margin: 0;
+}
+input[type="number"] {
+    -moz-appearance: textfield;
+    width: 100%;
+    height: 45px;
+    font-size: 18px;
+    text-align: center;
+    border-radius: 8px;
+    border: 2px solid #ddd;
+    outline: none;
+    margin-bottom: 15px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+button:hover {
+    cursor: pointer;
+    background: #5a67d8;
+
+}
+h1 {
+    margin-bottom: 10px;
+    color: #333;
+}
+p {
+    margin-bottom: 15px;
+    color: #555;
+    font-size: 15px;
+}
+/* Hint and attempts */
+#hint,
+#attempts {
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+/* Success & error styles (for JS later) */
+.success {
+    color: green;
+}
+
+.error {
+    color: red;
+}
